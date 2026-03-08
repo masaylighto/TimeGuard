@@ -1,0 +1,13 @@
+{
+  "Rules": [
+    {
+      "ExePath": "c:\\steamlibrary\\steamapps\\common\\elden ring\\game\\eldenring.exe",
+      "ExeName": "eldenring.exe",
+      "AllowedDays": [
+        "Saturday",
+        "Sunday"
+      ],
+      "DailyLimitMinutes": 180
+    }
+  ]
+}

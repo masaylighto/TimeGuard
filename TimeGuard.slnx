@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/cli/">
+    <Project Path="cli/TimeGuard.Cli.csproj" />
+  </Folder>
+  <Folder Name="/common/">
+    <Project Path="common/TimeGuard.Common.csproj" />
+  </Folder>
+  <Folder Name="/service/">
+    <Project Path="service/TimeGuard.Service.csproj" />
+  </Folder>
+</Solution>
